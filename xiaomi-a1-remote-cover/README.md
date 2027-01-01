@@ -23,7 +23,17 @@ Open the 3MF as a project in Bambu Studio. Select the correct spool and slice th
 
 ## What the photos show
 
-The reference set included the inside, outside, open end, closed end and an overview of the mat. Each main grid square measured 10 mm. The camera was level. The raised edges still appear larger than the grid underneath. The estimates below allow for that difference. The two plan views gave different length estimates, so V1 uses a value between them.
+[Five reference photos](reference-photos/v1/) document the borrowed cover and the cutting mat used for V1. Open a photo to inspect the original detail.
+
+| View | What to check |
+| --- | --- |
+| [Inside](reference-photos/v1/IMG_4238.jpeg) | Four side catches, two rear tabs, ribs and centre fin |
+| [Outside](reference-photos/v1/IMG_4239.jpeg) | Outline, rounded corners and thumb groove |
+| [Open end](reference-photos/v1/IMG_4240.jpeg) | Front curve, wall thickness and clip profiles |
+| [Closed end](reference-photos/v1/IMG_4241.jpeg) | Rear curve and lower lip |
+| [Cutting mat](reference-photos/v1/IMG_4242.jpeg) | Scale, with 10 mm between major grid lines |
+
+The camera was level. The raised edges still appear larger than the grid underneath. The estimates below allow for that difference. The two plan views gave different length estimates, so V1 uses a value between them.
 
 All dimensions are in millimetres. Measure along the cover from the straight, open end towards the rounded, closed end. A clip gap is the clear span between the opposite tips.
 
