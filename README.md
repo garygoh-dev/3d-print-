@@ -1,3 +1,5 @@
 # 3d-print
 
 3D printing projects.
+
+- [Xiaomi A1 TV remote battery cover](xiaomi-a1-remote-cover/) includes the P2S print file, editable model and fit notes.
