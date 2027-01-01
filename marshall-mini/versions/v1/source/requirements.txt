@@ -1,0 +1,8 @@
+lib3mf==2.5.0
+manifold3d==4.0.0
+shapely==2.2.0
+numpy==2.3.5
+trimesh==5.2.6
+svgpathtools==1.8.0
+scipy==1.17.0
+networkx==3.7
