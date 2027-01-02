@@ -1,0 +1,26 @@
+fully open 62 blind 217
+Inlay No error 3020 True solids 2 extent [79.15  21.375  0.84 ] cm3 0.217
+Controls No error 1360 True solids 4 extent [38.444  2.06   5.917] cm3 0.149
+Jade No error 4380 True solids 6 extent [79.15  37.05  10.078] cm3 0.366
+Charcoal1 No error 24596 True solids 1 extent [90.   41.6  15.04] cm3 20.112
+Combined1 No error 22978 True solids 1 extent [90.   43.16 15.04] cm3 20.478
+Gauge1 No error 2818 True solids 1 extent [10.   31.   15.04] cm3 1.057
+gauge 1 (-5.0, -15.5, 0.0, 5.0, 15.5, 15.039999961853027)
+fit 0 18 0.3694
+fit 32.5 21.4 0.0
+fit -37.2 14.5 0.0
+fit 39 9 0.0
+fit 2 12.2 0.0
+fit 1.3 17.8 0.0
+air 164.0519999999998
+Charcoal2 No error 24604 True solids 1 extent [90.   41.6  15.68] cm3 20.126
+Combined2 No error 22986 True solids 1 extent [90.   43.16 15.68] cm3 20.493
+Gauge2 No error 3262 True solids 1 extent [10.   31.   15.68] cm3 1.057
+gauge 2 (-5.0, -15.5, 0.0, 5.0, 15.5, 15.680000305175781)
+fit 0 18 0.0
+fit 32.5 21.4 0.0
+fit -37.2 14.5 0.0
+fit 39 9 0.0
+fit 2 12.2 0.0
+fit 1.3 17.8 0.0
+air 164.0519999999998

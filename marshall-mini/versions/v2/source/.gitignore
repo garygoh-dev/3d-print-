@@ -1,0 +1,12 @@
+__pycache__/
+/meshes/
+/final/
+/settings/
+/squashfs-root/
+/*.3mf
+/*.stl
+/*.png
+/badge.svg
+/Fit.json
+/Front1.json
+/Front2.json

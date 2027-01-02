@@ -1,0 +1,136 @@
+{
+  "plates": [
+    {
+      "plate_name": "Fit check - both catches",
+      "need_arrange": false,
+      "objects": [
+        {
+          "path": "meshes/Gauge1.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "pos_x": [
+            117
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "meshes/Gauge2.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "pos_x": [
+            139
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "One hole - snug",
+      "need_arrange": false,
+      "objects": [
+        {
+          "path": "meshes/Charcoal1.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "pos_x": [
+            128
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            1
+          ]
+        },
+        {
+          "path": "meshes/Jade.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "pos_x": [
+            128
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "Two holes - extra clearance",
+      "need_arrange": false,
+      "objects": [
+        {
+          "path": "meshes/Charcoal2.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "pos_x": [
+            128
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            1
+          ]
+        },
+        {
+          "path": "meshes/Jade.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "pos_x": [
+            128
+          ],
+          "pos_y": [
+            128
+          ],
+          "pos_z": [
+            0
+          ],
+          "assemble_index": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}
